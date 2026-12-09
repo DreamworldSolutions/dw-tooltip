@@ -224,6 +224,7 @@ export class DWTooltip extends LitElement {
     
     const self = this;
     let tippyOptions = {
+      maxWidth: 'min(350px, calc(100vw - 32px))',
       onShown(instance) {
         self.dispatchEvent(new CustomEvent('shown-tooltip', { detail: { instance } }));
       },
